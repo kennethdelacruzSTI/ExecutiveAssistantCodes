@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 'E' Monogram Path (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,38 h18 v5 h-13 v7 h11 v5 h-11 v8 h13 v5 h-18 Z"/>
+
+    <!-- 'A' Monogram Path (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,68 L66,38 h6 L80,68 h-6 L72.5,62 h-9 L62,68 Z M64.8,57 h6.4 L68,44.5 Z"/>
+</vector>

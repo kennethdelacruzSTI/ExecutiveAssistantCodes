@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "717461771467",
+    "project_id": "ea-assistant-e6e84",
+    "storage_bucket": "ea-assistant-e6e84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717461771467:android:ccf16ce919d49c8cdd374e",
+        "android_client_info": {
+          "package_name": "com.example.eaexecutiveassistant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717461771467-22c7p8r4effvck7c6uft28j42piur484.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.eaexecutiveassistant",
+            "certificate_hash": "59e62a839516da7c9c6565f6abe131bee0b7b0b2"
+          }
+        },
+        {
+          "client_id": "717461771467-0djercec26bdg3eht8il8ceiovr4ejpk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjG-8xA_wMm44vmU0dAs-Njvbt2sEv2HM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717461771467-0djercec26bdg3eht8il8ceiovr4ejpk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
